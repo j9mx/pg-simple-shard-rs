@@ -1,0 +1,15 @@
+[package]
+name = "pg-simple-shard-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.36", features = ["full"] }
+pgwire = "0.24"
+sqlparser = "0.43"
+tokio-postgres = "0.7.10"
+postgres-types = "0.2.6"
+thiserror = "1.0"
+futures = "0.3"
+async-trait = "0.1"
+
